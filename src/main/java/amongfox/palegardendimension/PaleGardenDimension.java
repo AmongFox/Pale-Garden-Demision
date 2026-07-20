@@ -13,7 +13,7 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.neoforge.common.NeoForge;
-import net.neoforged.neoforge.event.entity.living.FinalizeSpawnEvent;
+import net.neoforged.neoforge.event.entity.EntityJoinLevelEvent;
 
 @Mod(PaleGardenDimension.MODID)
 public class PaleGardenDimension {
@@ -27,7 +27,8 @@ public class PaleGardenDimension {
     }
 
     @SubscribeEvent
-    public void onFinalizeSpawn(FinalizeSpawnEvent event) {
+    public void onEntityJoin(EntityJoinLevelEvent event) {
+        if (event.getLevel().isClientSide()) return;
         if (!(event.getEntity() instanceof Creaking creaking)) return;
 
         Identifier dim = creaking.level().dimension().registry();

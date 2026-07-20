@@ -1,0 +1,13 @@
+{
+  "itemGroup.palegardendimension": "Example Mod Tab",
+  "block.palegardendimension.example_block": "Example Block",
+  "item.palegardendimension.example_item": "Example Item",
+
+  "palegardendimension.configuration.title": "Pale Garden Dimension Configs",
+  "palegardendimension.configuration.section.palegardendimension.common.toml": "Pale Garden Dimension Configs",
+  "palegardendimension.configuration.section.palegardendimension.common.toml.title": "Pale Garden Dimension Configs",
+  "palegardendimension.configuration.items": "Item List",
+  "palegardendimension.configuration.logDirtBlock": "Log Dirt Block",
+  "palegardendimension.configuration.magicNumberIntroduction": "Magic Number Text",
+  "palegardendimension.configuration.magicNumber": "Magic Number"
+}

@@ -1,0 +1,8 @@
+{
+  "frame_top_right": "minecraft:pale_oak_planks",
+  "frame_top_left": "minecraft:pale_oak_planks",
+  "frame_bottom_right": "minecraft:pale_oak_log",
+  "frame_bottom_left": "minecraft:pale_oak_log",
+  "mode": "worldportal:horizontal",
+  "destination": "pale_garden_dimension:overworld"
+}

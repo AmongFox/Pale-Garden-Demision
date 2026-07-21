@@ -31,7 +31,7 @@ public class PaleGardenDimension {
         if (event.getLevel().isClientSide()) return;
         if (!(event.getEntity() instanceof Creaking creaking)) return;
 
-        Identifier dim = creaking.level().dimension().registry();
+        Identifier dim = creaking.level().dimension().identifier();
         if (!dim.getNamespace().equals("pale_garden_dimension") || !dim.getPath().equals("overworld")) return;
 
         AttributeInstance speed = creaking.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.MOVEMENT_SPEED);
